@@ -1,30 +1,22 @@
 #include <stdio.h>
-float average (int num[],int size) 
+void change(int num[],int i , int v)
 {
-    int i;
-    int sum=0;
-    for(i=0;i<size;i++)
-    {
-        sum=sum+num[i];
-    }
-    return (float)sum/size;
+    num[i]=v;
 }
 int main()
 {
-    int n,i,size;
-    int num[100];
-    float avg;
-    printf("請輸入參加人數:");
-    scanf("%d",&n);
-    for(i=0;i<n;i++)
+    int num[5]={50,60,70,80,90};
+    int i ;
+    printf("修改前");
+    for(i=0;i<5;i++)
     {
-        printf("請輸入第%d位參加者的幸運指數:",i+1);
-        scanf("%d",&num[i]);
+        printf("%d",num[i]);
     }
-    size=sizeof(num)/sizeof(num[0]);
-    avg=average(num,n);
-    printf("陣列人數:%d\n",n);
-    printf("陣列容量:%d\n",size);
-    printf("平均幸運指數:%.2f\n",avg);
+    change(num,2,75);
+    printf("\n修改後");
+    for(i=0;i<5;i++)
+    {
+        printf("%d",num[i]);
+    }
     return 0;
 }
