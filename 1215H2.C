@@ -1,16 +1,17 @@
 #include <stdio.h>
-
-struct ticket {
+struct ticket 
+{
 char name[50];
 };
-
-struct movie {
+struct movie 
+{
 int quantity;
 int price;
 struct ticket film;
 };
 
-int main() {
+int main() 
+{
 struct movie m;
 printf("請輸入票數：");
 scanf("%d", &m.quantity);
